@@ -1,0 +1,1529 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/uk-csharp-mai-2008/dodatki.html">
+      
+      
+        <link rel="prev" href="prodovzhennia-sliduie.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>14. Додатки - Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#14" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5" class="md-header__button md-logo" aria-label="Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              14. Додатки
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в темний режим"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Перейти в темний режим" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в світлий режим"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Перейти в світлий режим" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/uk-csharp-mai-2008" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5" class="md-nav__button md-logo" aria-label="Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Вивчення C# версії 3.0 з використанням фреймворку .NET 3.5
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/uk-csharp-mai-2008" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ласкаво просимо
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vstup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Вступ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vstanovlennia-visual-c-2008.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Встановлення Visual C# 2008
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="----osnovi-movi-c.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.     Основи мови C#
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="klasi-strukturi-interfeisi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Класи, структури, інтерфейси
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="poshireni-klasi-net.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Поширені класи .NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="tririvnevi-arkhitekturi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Трирівневі архітектури
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="grafichni-interfeisi-na-c-ta-vsnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Графічні інтерфейси на C# та VS.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="podiyi-koristuvacha.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Події користувача
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dostup-do-baz-danikh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Доступ до баз даних
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="potoki-vikonannia.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Потоки виконання
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="internet-programuvannia.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Інтернет-програмування
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="veb-servisi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Веб-сервіси
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="prodovzhennia-sliduie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Продовження слідує…
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Додатки
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="dodatki.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Додатки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#141-sgbd-sql-server-express-2005" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1. SGBD « » SQL «Server Express 2005»
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.1. SGBD « » SQL «Server Express 2005»">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1411" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1.1. Встановлення
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1412-sql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1.2. Запуск / зупинка сервера SQL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1413-jpa-jpa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1.3. Створення користувача jpa та бази даних jpa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1414-articles-jpa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1.4. Створення таблиці [ARTICLES] у базі даних jpa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1415-adonet-sql-server-express" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1.5. Коннектор ADO.NET від SQL Server Express
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#142-sgbd-mysql5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2. SGBD MySQL5
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.2. SGBD MySQL5">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1421" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.1. Встановлення
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1422-mysql5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.2. Запустити / Зупинити MySQL5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1423-mysql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.3. Клієнти для адміністрування MySQL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1424-jpa-jpa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.4. Створення користувача jpa та бази даних jpa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1425-adonet-mysql5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.5. Встановлення коннектора ADO.NET з MySQL5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1426-odbc-mysql5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2.6. Встановлення драйвера ODBC від MySQL5
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="refheading10404171168783983" name="refheading10404171168783983" class="odt-bookmark-anchor"></span></p>
+<h1 id="14">14. <span style="color: #365f91">Додатки</span></h1>
+<p><span id="refheading10404191168783983" name="refheading10404191168783983" class="odt-bookmark-anchor"></span>
+<span id="sqlserver2005" name="sqlserver2005" class="odt-bookmark-anchor"></span></p>
+<h2 id="141-sgbd-sql-server-express-2005">14.1. <span style="color: #4f81bd"><strong>SGBD «</strong> <strong>» SQL «Server Express 2005»</strong></span></h2>
+<p><span id="refheading10404211168783983" name="refheading10404211168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1411">14.1.1. <span style="color: #4f81bd">Встановлення</span></h3>
+<p>SGBD SQL Server Express 2005 доступний за посиланням [http://msdn.microsoft.com/vstudio/express/sql/download/]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F8000004986CB3F57F.png" width="445" height="412" style="display:inline-block; margin:4px;width:11.779cm;height:10.89cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F8000004986CB3F57F.png" /></td></tr></table>
+
+<ul>
+  <li>за посиланням [1]: спочатку завантажте та встановіть платформу .NET 2.0
+  </li>
+  <li>за посиланням [2]: потім встановіть та завантажте SQL Server Express 2005
+  </li>
+  <li>у [3]: потім встановити та завантажити SQL Server Management Studio Express, що дозволяє адмініструвати SQL Server
+  </li>
+</ul>
+
+<p>В результаті встановлення SQL Server Express у [Démarrer / Programmes ] створюється папка:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000068F000000E26B28488E.png" width="588" height="79" style="display:inline-block; margin:4px;width:15.55cm;height:2.09cm;" class="odt-zoomable" data-zoom-src="images/100000000000068F000000E26B28488E.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: програма налаштування сервера SQL. Також дозволяє запускати/зупиняти сервер
+  </li>
+  <li>у [2]: програма адміністрування сервера
+  </li>
+</ul>
+
+<p><span id="refheading10404231168783983" name="refheading10404231168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1412-sql">14.1.2. <span style="color: #4f81bd">Запуск / зупинка сервера SQL</span></h3>
+<p>Як і в попередніх випадках з SGBD, сервер SQL Express було встановлено як службу Windows з автоматичним запуском. Ми змінюємо цю конфігурацію:</p>
+<p>[Démarrer / Panneau de configuration / Performances et maintenance / Outils d&#x27;administration / Services ]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007D60000018C7A96A1AF.png" width="602" height="119" style="display:inline-block; margin:4px;width:15.921cm;height:3.14cm;" class="odt-zoomable" data-zoom-src="images/10000000000007D60000018C7A96A1AF.png" /></td></tr></table>
+
+<ul>
+  <li>на [1]: двічі клацаємо на [Services]
+  </li>
+  <li>на [2]: бачимо, що присутня служба з назвою [SQL Server], що вона запущена ([3]) і що її запуск відбувається автоматично ([4]).
+  </li>
+  <li>у [5]: ще одна служба, пов’язана з SQL Server, під назвою «SQL Server Browser», також активна та запускається автоматично.
+  </li>
+</ul>
+
+<p>Щоб змінити ці налаштування, двічі клацніть на службі [SQL Server]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000779000003EF4BCBA005.png" width="574" height="302" style="display:inline-block; margin:4px;width:15.18cm;height:7.99cm;" class="odt-zoomable" data-zoom-src="images/1000000000000779000003EF4BCBA005.png" /></td></tr></table>
+
+<ul>
+  <li>на [1]: встановлюємо ручний запуск служби
+  </li>
+  <li>на [2]: зупиняємо його
+  </li>
+  <li>на [3]: підтверджуємо нову конфігурацію служби
+  </li>
+</ul>
+
+<p>Аналогічно слід вчинити зі службою [SQL Server Browser] (див. [5] вище). Щоб вручну запустити та зупинити службу SQL Server 2005, можна скористатися програмою [1] із папки [SQL server]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006EC000000DB19048572.png" width="532" height="66" style="display:inline-block; margin:4px;width:14.071cm;height:1.739cm;" class="odt-zoomable" data-zoom-src="images/10000000000006EC000000DB19048572.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007400000032E76E35439.png" width="557" height="244" style="display:inline-block; margin:4px;width:14.73cm;height:6.459cm;" class="odt-zoomable" data-zoom-src="images/10000000000007400000032E76E35439.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: переконайтеся, що протокол TCP/IP увімкнено (enabled), а потім перейдіть до властивостей протоколу.
+  </li>
+  <li>у [2]: на вкладці [IP Addresses], опція [IPAll]:
+    <ul>
+      <li>поле [TCP Dynamic ports] залишається порожнім
+      </li>
+      <li>порт прослуховування сервера встановлено на 1433 у [TCP Port]
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000741000002474F71C69E.png" width="557" height="175" style="display:inline-block; margin:4px;width:14.741cm;height:4.63cm;" class="odt-zoomable" data-zoom-src="images/1000000000000741000002474F71C69E.png" /></td></tr></table>
+
+<ul>
+  <li>у [3]: клацнувши правою кнопкою миші на службі [SQL Server], можна отримати доступ до опцій запуску/зупинки сервера. У цьому випадку ми запускаємо його.
+  </li>
+  <li>у [4]: запущено сервер SQL
+  </li>
+</ul>
+
+<p><span id="refheading10404251168783983" name="refheading10404251168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1413-jpa-jpa">14.1.3. <span style="color: #4f81bd">Створення користувача jpa та бази даних jpa</span></h3>
+<p>Запустимо SGBD, як зазначено вище, а потім адміністративну програму [1] через меню, наведене нижче:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F60000012C22603105.png" width="381" height="90" style="display:inline-block; margin:4px;width:10.081cm;height:2.379cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F60000012C22603105.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000070F000002B1AB4DA4AB.png" width="542" height="207" style="display:inline-block; margin:4px;width:14.34cm;height:5.47cm;" class="odt-zoomable" data-zoom-src="images/100000000000070F000002B1AB4DA4AB.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: підключаємося до сервера SQL як <b>адміністратор </b>Windows
+  </li>
+  <li>у [2]: налаштовуємо параметри з’єднання
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006EE000001CE617452C5.png" width="532" height="139" style="display:inline-block; margin:4px;width:14.079cm;height:3.671cm;" class="odt-zoomable" data-zoom-src="images/10000000000006EE000001CE617452C5.png" /></td></tr></table>
+
+<ul>
+  <li>в [3]: вмикаємо змішаний режим підключення до сервера: або за допомогою логіна Windows (користувача Windows), або за допомогою логіна сервера SQL (облікового запису, створеного на сервері SQL, незалежного від будь-якого облікового запису Windows).
+  </li>
+  <li>у [3b]: створюється користувач сервера SQL
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000730000001EE91E64558.png" width="552" height="148" style="display:inline-block; margin:4px;width:14.61cm;height:3.919cm;" class="odt-zoomable" data-zoom-src="images/1000000000000730000001EE91E64558.png" /></td></tr></table>
+
+<ul>
+  <li>у [4]: опція [General]
+  </li>
+  <li>у [5]: логін
+  </li>
+  <li>в [6]: пароль (тут <b>jpa</b>)
+  </li>
+  <li>у [7]: опція [Server Roles]
+  </li>
+  <li>у [8]: користувач <b>jpa </b>матиме право створювати бази даних
+  </li>
+</ul>
+
+<p>Підтверджуємо цю конфігурацію:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000688000001A3137DA9B5.png" width="502" height="125" style="display:inline-block; margin:4px;width:13.27cm;height:3.32cm;" class="odt-zoomable" data-zoom-src="images/1000000000000688000001A3137DA9B5.png" /></td></tr></table>
+
+<ul>
+  <li>у [9]: користувач <b>jpa </b>створено
+  </li>
+  <li>в [10]: виходимо з системи
+  </li>
+  <li>у [11]: повторно входимо в систему
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006AC0000025D8C5C4763.png" width="513" height="181" style="display:inline-block; margin:4px;width:13.561cm;height:4.8cm;" class="odt-zoomable" data-zoom-src="images/10000000000006AC0000025D8C5C4763.png" /></td></tr></table>
+
+<ul>
+  <li>в [12]: вхід під ім&#x27;ям користувача jpa/jpa
+  </li>
+  <li>у [13]: після входу користувач <b>jpa </b>створює базу даних
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006C80000028F68F2AB16.png" width="521" height="197" style="display:inline-block; margin:4px;width:13.78cm;height:5.2cm;" class="odt-zoomable" data-zoom-src="images/10000000000006C80000028F68F2AB16.png" /></td></tr></table>
+
+<ul>
+  <li>у [14]: база матиме назву <b>jpa</b>
+  </li>
+  <li>у [15]: і належатиме користувачеві <b>jpa</b>
+  </li>
+  <li>у [16]: база даних <b>jpa </b>створена
+  </li>
+</ul>
+
+<p><span id="refheading10404271168783983" name="refheading10404271168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1414-articles-jpa">14.1.4. <span style="color: #4f81bd">Створення таблиці [ARTICLES] у базі даних jpa</span></h3>
+<p>Ми створюємо таблицю [ARTICLES] на основі наступного скрипта SQL:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
+<span class="odt-code-line"><span class="odt-code-line-content">/* створення таблиці */</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">CREATE</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#808080">(</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ID            <span style="color:#0000ff">INTEGER</span> <span style="color:#808080">NOT</span> <span style="color:#808080">NULL,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    NOM           <span style="color:#0000ff">VARCHAR</span><span style="color:#808080">(</span>20<span style="color:#808080">)</span> <span style="color:#808080">NOT</span> <span style="color:#808080">NULL,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    PRIX          <span style="color:#0000ff">DOUBLE</span> <span style="color:#0000ff">PRECISION</span> <span style="color:#808080">NOT</span> <span style="color:#808080">NULL,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    STOCKACTUEL   <span style="color:#0000ff">INTEGER</span> <span style="color:#808080">NOT</span> <span style="color:#808080">NULL,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    STOCKMINIMUM  <span style="color:#0000ff">INTEGER</span> <span style="color:#808080">NOT</span> <span style="color:#808080">NULL</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">INSERT</span> <span style="color:#0000ff">INTO</span> ARTICLES <span style="color:#808080">(</span>ID<span style="color:#808080">,</span> NOM<span style="color:#808080">,</span> PRIX<span style="color:#808080">,</span> STOCKACTUEL<span style="color:#808080">,</span> STOCKMINIMUM<span style="color:#808080">)</span> <span style="color:#0000ff">VALUES</span> <span style="color:#808080">(</span>1<span style="color:#808080">,</span> <span style="color:#ff0000">&#x27;article1&#x27;</span><span style="color:#808080">,</span> 100<span style="color:#808080">,</span> 10<span style="color:#808080">,</span> 1<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">INSERT</span> <span style="color:#0000ff">INTO</span> ARTICLES <span style="color:#808080">(</span>ID<span style="color:#808080">,</span> NOM<span style="color:#808080">,</span> PRIX<span style="color:#808080">,</span> STOCKACTUEL<span style="color:#808080">,</span> STOCKMINIMUM<span style="color:#808080">)</span> <span style="color:#0000ff">VALUES</span> <span style="color:#808080">(</span>2<span style="color:#808080">,</span> <span style="color:#ff0000">&#x27;article2&#x27;</span><span style="color:#808080">,</span> 200<span style="color:#808080">,</span> 20<span style="color:#808080">,</span> 2<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">INSERT</span> <span style="color:#0000ff">INTO</span> ARTICLES <span style="color:#808080">(</span>ID<span style="color:#808080">,</span> NOM<span style="color:#808080">,</span> PRIX<span style="color:#808080">,</span> STOCKACTUEL<span style="color:#808080">,</span> STOCKMINIMUM<span style="color:#808080">)</span> <span style="color:#0000ff">VALUES</span> <span style="color:#808080">(</span>3<span style="color:#808080">,</span> <span style="color:#ff0000">&#x27;article3&#x27;</span><span style="color:#808080">,</span> 300<span style="color:#808080">,</span> 30<span style="color:#808080">,</span> 3<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">/* обмеження цілісності */</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> CHK_ID <span style="color:#0000ff">check</span> <span style="color:#808080">(</span>ID<span style="color:#808080">&gt;</span>0<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> CHK_PRIX <span style="color:#0000ff">check</span> <span style="color:#808080">(</span>PRIX<span style="color:#808080">&gt;</span>0<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> CHK_STOCKACTUEL <span style="color:#0000ff">check</span> <span style="color:#808080">(</span>STOCKACTUEL<span style="color:#808080">&gt;</span>0<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> CHK_STOCKMINIMUM <span style="color:#0000ff">check</span> <span style="color:#808080">(</span>STOCKMINIMUM<span style="color:#808080">&gt;</span>0<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> CHK_NOM <span style="color:#0000ff">check</span> <span style="color:#808080">(</span>NOM<span style="color:#808080">&lt;&gt;</span><span style="color:#ff0000">&#x27;&#x27;</span><span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> UNQ_NOM <span style="color:#0000ff">UNIQUE</span> <span style="color:#808080">(</span>NOM<span style="color:#808080">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">/* первинний ключ */</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">ALTER</span> <span style="color:#0000ff">TABLE</span> ARTICLES <span style="color:#0000ff">ADD</span> <span style="color:#0000ff">CONSTRAINT</span> PK_ARTICLES <span style="color:#0000ff">PRIMARY</span> <span style="color:#0000ff">KEY</span> <span style="color:#808080">(</span>ID<span style="color:#808080">);</span></span></span>
+</code></pre></div>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007AD00000436F571C94A.png" width="590" height="324" style="display:inline-block; margin:4px;width:15.6cm;height:8.56cm;" class="odt-zoomable" data-zoom-src="images/10000000000007AD00000436F571C94A.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: відкриваємо скрипт SQL
+  </li>
+  <li>у [2]: вказуємо скрипт SQL
+  </li>
+  <li>у [3]: потрібно знову авторизуватися (jpa/jpa)
+  </li>
+  <li>у [4]: скрипт, який буде виконано
+  </li>
+  <li>у [5]: вибрати базу даних, у якій буде виконано скрипт
+  </li>
+  <li>у [6]: виконати його
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B100000254EFD783AF.png" width="591" height="179" style="display:inline-block; margin:4px;width:15.63cm;height:4.731cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B100000254EFD783AF.png" /></td></tr></table>
+
+<ul>
+  <li>у [7]: результат виконання: створено таблицю [ARTICLES].
+  </li>
+  <li>у [8]: запит на перегляд її вмісту
+  </li>
+  <li>у [9]: вміст таблиці.
+  </li>
+</ul>
+
+<p><span id="refheading10404291168783983" name="refheading10404291168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1415-adonet-sql-server-express">14.1.5. <span style="color: #4f81bd">Коннектор ADO.NET від SQL Server Express</span></h3>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000063D000000F7A9616365.png" width="479" height="74" style="display:inline-block; margin:4px;width:12.681cm;height:1.96cm;" class="odt-zoomable" data-zoom-src="images/100000000000063D000000F7A9616365.png" /></td></tr></table>
+
+<p>Коннектор ADO.NET — це сукупність класів, які дозволяють додатку .NET використовувати SGBD SQL Server Express 2005. Класи коннектора знаходяться в просторі імен [System.Data], який вбудовано доступний на будь-якій платформі .NET.</p>
+<p><span id="refheading10404311168783983" name="refheading10404311168783983" class="odt-bookmark-anchor"></span>
+<span id="mysql5" name="mysql5" class="odt-bookmark-anchor"></span></p>
+<h2 id="142-sgbd-mysql5">14.2. <span style="color: #4f81bd"><strong>SGBD</strong> <strong>MySQL5</strong></span></h2>
+<p><span id="refheading10404331168783983" name="refheading10404331168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1421">14.2.1. <span style="color: #4f81bd">Встановлення</span></h3>
+<p>SGBD MySQL5 доступний за адресою [http://dev.mysql.com/downloads/]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007530000013581C306A0.png" width="562" height="93" style="display:inline-block; margin:4px;width:14.88cm;height:2.45cm;" class="odt-zoomable" data-zoom-src="images/10000000000007530000013581C306A0.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: виберіть потрібну версію
+  </li>
+  <li>за посиланням [2]: виберіть версію для Windows
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006E50000020A704D94B1.png" width="530" height="156" style="display:inline-block; margin:4px;width:14.011cm;height:4.14cm;" class="odt-zoomable" data-zoom-src="images/10000000000006E50000020A704D94B1.png" /></td></tr></table>
+
+<ul>
+  <li>на [3]: виберіть потрібну версію Windows
+  </li>
+  <li>у [4]: завантажений zip-файл містить виконуваний файл [Setup.exe] [4b], який потрібно розпакувати та запустити для встановлення MySQL5
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007F7000002774CA03BD0.png" width="612" height="189" style="display:inline-block; margin:4px;width:16.18cm;height:5.009cm;" class="odt-zoomable" data-zoom-src="images/10000000000007F7000002774CA03BD0.png" /></td></tr></table>
+
+<ul>
+  <li>у [5]: виберіть «Типову інсталяцію»
+  </li>
+  <li>у [6]: після завершення встановлення можна налаштувати сервер MySQL5
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007F000000258D1668C40.png" width="610" height="180" style="display:inline-block; margin:4px;width:16.131cm;height:4.761cm;" class="odt-zoomable" data-zoom-src="images/10000000000007F000000258D1668C40.png" /></td></tr></table>
+
+<ul>
+  <li>в [7]: вибрати стандартну конфігурацію, яка вимагає найменше запитань
+  </li>
+  <li>у [8]: сервер MySQL5 працюватиме як служба Windows
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007EF000002AB0D17EDA4.png" width="609" height="205" style="display:inline-block; margin:4px;width:16.12cm;height:5.42cm;" class="odt-zoomable" data-zoom-src="images/10000000000007EF000002AB0D17EDA4.png" /></td></tr></table>
+
+<ul>
+  <li>в [9]: за замовчуванням адміністратором сервера є <b>користувач root </b>без пароля. Можна залишити цю конфігурацію або призначити <b>root</b> новий пароль. Якщо встановлення MySQL5 відбувається після видалення попередньої версії, ця операція може завершитися невдачею. Повернутися до попереднього стану буде складніше.
+  </li>
+  <li>у [10]: запитується конфігурація сервера
+  </li>
+</ul>
+
+<p>Під час встановлення MySQL5 у папці [Démarrer / Programmes ] створюється папка:</p>
+<p><img src="images/10000000000002CC000000607DE6A22C.png" width="501" height="67" style="width:13.259cm;height:1.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002CC000000607DE6A22C.png" /></p>
+<p>Для переконфігурації сервера можна використати файл [MySQL Server Instance Config Wizard]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007570000012A1C6895F6.png" width="564" height="90" style="display:inline-block; margin:4px;width:14.91cm;height:2.371cm;" class="odt-zoomable" data-zoom-src="images/10000000000007570000012A1C6895F6.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003F20000014D39A009C8.png" width="303" height="100" style="display:inline-block; margin:4px;width:8.02cm;height:2.641cm;" class="odt-zoomable" data-zoom-src="images/10000000000003F20000014D39A009C8.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000077D000001A0C75B1F22.png" width="575" height="125" style="display:inline-block; margin:4px;width:15.221cm;height:3.3cm;" class="odt-zoomable" data-zoom-src="images/100000000000077D000001A0C75B1F22.png" /></td></tr></table>
+
+<ul>
+  <li>на [3]: змінюємо пароль користувача root (тут root/root)
+  </li>
+</ul>
+
+<p><span id="refheading10404351168783983" name="refheading10404351168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1422-mysql5">14.2.2. <span style="color: #4f81bd">Запустити / Зупинити MySQL5</span></h3>
+<p>Сервер MySQL5 було встановлено як службу Windows з автоматичним запуском, c.a.d запускається одразу після запуску Windows. Такий режим роботи є малопрактичним. Ми змінимо його:</p>
+<p>[Démarrer / Panneau de configuration / Performances et maintenance / Outils d&#x27;administration / Services ]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007E20000018EF1D4D5AE.png" width="605" height="119" style="display:inline-block; margin:4px;width:16.02cm;height:3.161cm;" class="odt-zoomable" data-zoom-src="images/10000000000007E20000018EF1D4D5AE.png" /></td></tr></table>
+
+<ul>
+  <li>на [1]: двічі клацаємо на [Services]
+  </li>
+  <li>на [2]: бачимо, що присутня служба з назвою [MySQL], що вона запущена ([3]) і що її запуск відбувається автоматично ([4]).
+  </li>
+</ul>
+
+<p>Щоб змінити ці налаштування, двічі клацніть на службі [MySQL]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000078E000003EFEEB5D634.png" width="580" height="302" style="display:inline-block; margin:4px;width:15.349cm;height:7.99cm;" class="odt-zoomable" data-zoom-src="images/100000000000078E000003EFEEB5D634.png" /></td></tr></table>
+
+<ul>
+  <li>на [1]: переводимо службу на ручний запуск
+  </li>
+  <li>на [2]: зупиняємо його
+  </li>
+  <li>на [3]: підтверджуємо нову конфігурацію служби
+  </li>
+</ul>
+
+<p>Щоб вручну запустити та зупинити службу MySQL, можна створити два ярлики:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007AD000001EB00B57175.png" width="590" height="147" style="display:inline-block; margin:4px;width:15.6cm;height:3.9cm;" class="odt-zoomable" data-zoom-src="images/10000000000007AD000001EB00B57175.png" /></td></tr></table>
+
+<ul>
+  <li>в [1]: ярлик для запуску MySQL5
+  </li>
+  <li>[2] — ярлик для його зупинки
+  </li>
+</ul>
+
+<p><span id="refheading10404371168783983" name="refheading10404371168783983" class="odt-bookmark-anchor"></span>
+<span id="mysql5-clients-gui" name="mysql5-clients-gui" class="odt-bookmark-anchor"></span></p>
+<h3 id="1423-mysql">14.2.3. <span style="color: #4f81bd">Клієнти для адміністрування MySQL</span></h3>
+<p>На сайті MySQL можна знайти клієнти для адміністрування SGBD:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B30000016A21CF87ED.png" width="591" height="108" style="display:inline-block; margin:4px;width:15.64cm;height:2.87cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B30000016A21CF87ED.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: виберіть [MySQL GUI Tools], який містить різні графічні клієнти, що дозволяють або адмініструвати SGBD, або використовувати його
+  </li>
+  <li>у [2]: вибрати відповідну версію для Windows
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000742000001257C8AE0CD.png" width="557" height="88" style="display:inline-block; margin:4px;width:14.75cm;height:2.32cm;" class="odt-zoomable" data-zoom-src="images/1000000000000742000001257C8AE0CD.png" /></td></tr></table>
+
+<ul>
+  <li>в [3]: завантажте файл .msi для запуску
+  </li>
+  <li>в [4]: після завершення встановлення у папці [Menu Démarrer / Programmes / mySQL] з’являться нові ярлики.
+  </li>
+</ul>
+
+<p>Запустимо MySQL (через ярлики, які ви створили), а потім запустимо [MySQL Administrator] через меню вище:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007CF000002BBA31D8BFC.png" width="600" height="210" style="display:inline-block; margin:4px;width:15.87cm;height:5.549cm;" class="odt-zoomable" data-zoom-src="images/10000000000007CF000002BBA31D8BFC.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: введіть пароль користувача root (тут — root)
+  </li>
+  <li>у [2]: ми увійшли в систему і бачимо, що MySQL активний
+  </li>
+</ul>
+
+<p><span id="refheading10404391168783983" name="refheading10404391168783983" class="odt-bookmark-anchor"></span></p>
+<h3 id="1424-jpa-jpa">14.2.4. <span style="color: #4f81bd">Створення користувача jpa та бази даних jpa</span></h3>
+<p>Тепер ми створюємо базу даних під назвою <strong>jpa</strong> та користувача з такою ж назвою. Спочатку користувача:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000073C000003B44350B48E.png" width="556" height="284" style="display:inline-block; margin:4px;width:14.7cm;height:7.519cm;" class="odt-zoomable" data-zoom-src="images/100000000000073C000003B44350B48E.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: вибираємо [User Administration]
+  </li>
+  <li>у [2]: клацаємо правою кнопкою миші в області [User accounts], щоб створити нового користувача
+  </li>
+  <li>у [3]: користувач називається <b>jpa, </b>а його пароль — <b>jpa</b>
+  </li>
+  <li>у [4]: підтверджуємо створення
+  </li>
+  <li>у [5]: користувач [jpa] з’являється у вікні [User Accounts]
+  </li>
+</ul>
+
+<p>Тепер база даних:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006AC0000035C08DBB227.png" width="513" height="258" style="display:inline-block; margin:4px;width:13.561cm;height:6.83cm;" class="odt-zoomable" data-zoom-src="images/10000000000006AC0000035C08DBB227.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: вибір опції [Catalogs]
+  </li>
+  <li>у [2]: клацніть правою кнопкою миші на вікні [Schemata], щоб створити нову схему (позначає базу даних)
+  </li>
+  <li>у [3]: присвоюємо назву новій схемі
+  </li>
+  <li>у [4]: вона з’являється у вікні [Schemata]
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000061E0000023F97A16228.png" width="470" height="172" style="display:inline-block; margin:4px;width:12.43cm;height:4.56cm;" class="odt-zoomable" data-zoom-src="images/100000000000061E0000023F97A16228.png" /></td></tr></table>
+
+<ul>
+  <li>у [5]: вибираємо схему [jpa]
+  </li>
+  <li>у [6]: з’являються об’єкти схеми [jpa], зокрема таблиці. Їх ще немає. Клацнувши правою кнопкою миші, можна створити їх. Ми залишаємо це завдання читачеві.
+  </li>
+</ul>
+
+<p>Повернемося до користувача [jpa], щоб надати йому всі права на схему [jpa]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006B300000348B1B61CEA.png" width="514" height="252" style="display:inline-block; margin:4px;width:13.61cm;height:6.669cm;" class="odt-zoomable" data-zoom-src="images/10000000000006B300000348B1B61CEA.png" /></td></tr></table>
+
+<ul>
+  <li>у [1], а потім у [2]: вибираємо користувача [jpa]
+  </li>
+  <li>в [3]: вибираємо вкладку [Schema Privileges]
+  </li>
+  <li>у [4]: вибираємо схему [jpa]
+  </li>
+  <li>у [5]: надати користувачеві [jpa] усі права на схему [jpa]
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000059C000003D9DF0F33C0.png" width="431" height="296" style="display:inline-block; margin:4px;width:11.4cm;height:7.819cm;" class="odt-zoomable" data-zoom-src="images/100000000000059C000003D9DF0F33C0.png" /></td></tr></table>
+
+<ul>
+  <li>в [6]: підтверджуємо внесені зміни
+  </li>
+</ul>
+
+<p>Щоб перевірити, чи може користувач [jpa] працювати зі схемою [jpa], закриваємо адміністратора MySQL. Запускаємо його знову і цього разу входимо під ім’ям [jpa/jpa]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000064B0000027AB14B03A9.png" width="483" height="190" style="display:inline-block; margin:4px;width:12.79cm;height:5.031cm;" class="odt-zoomable" data-zoom-src="images/100000000000064B0000027AB14B03A9.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: входимо (jpa/jpa)
+  </li>
+  <li>у [2]: вхід відбувся успішно, і в [Schemata] ми бачимо схеми, до яких маємо права. Ми бачимо схему [jpa].
+  </li>
+</ul>
+
+<p>Тепер ми створимо таблицю [ARTICLES] за допомогою скрипта SQL.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007830000023DF0CDB6C1.png" width="577" height="172" style="display:inline-block; margin:4px;width:15.259cm;height:4.551cm;" class="odt-zoomable" data-zoom-src="images/10000000000007830000023DF0CDB6C1.png" /></td></tr></table>
+
+<ul>
+  <li>у [1]: скористайтеся додатком [MySQL Query Browser]
+  </li>
+  <li>у [2], [3], [4]: увійти в систему (jpa / jpa / jpa)
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000693000001A3D1B497A6.png" width="505" height="125" style="display:inline-block; margin:4px;width:13.36cm;height:3.32cm;" class="odt-zoomable" data-zoom-src="images/1000000000000693000001A3D1B497A6.png" /></td></tr></table>
+
+<ul>
+  <li>в [5]: відкрити скрипт SQL для його виконання
+  </li>
+  <li>у [6]: вказати наступний скрипт [schema-articles.sql]:
+  </li>
+</ul>
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span>
+<span class="normal"><a href="#__codelineno-0-14">14</a></span>
+<span class="normal"><a href="#__codelineno-0-15">15</a></span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span>
+<span class="normal"><a href="#__codelineno-0-17">17</a></span>
+<span class="normal"><a href="#__codelineno-0-18">18</a></span>
+<span class="normal"><a href="#__codelineno-0-19">19</a></span>
+<span class="normal"><a href="#__codelineno-0-20">20</a></span>
+<span class="normal"><a href="#__codelineno-0-21">21</a></span>
+<span class="normal"><a href="#__codelineno-0-22">22</a></span>
+<span class="normal"><a href="#__codelineno-0-23">23</a></span>
+<span class="normal"><a href="#__codelineno-0-24">24</a></span>
+<span class="normal"><a href="#__codelineno-0-25">25</a></span>
+<span class="normal"><a href="#__codelineno-0-26">26</a></span>
+<span class="normal"><a href="#__codelineno-0-27">27</a></span>
+<span class="normal"><a href="#__codelineno-0-28">28</a></span>
+<span class="normal"><a href="#__codelineno-0-29">29</a></span>
+<span class="normal"><a href="#__codelineno-0-30">30</a></span>
+<span class="normal"><a href="#__codelineno-0-31">31</a></span>
+<span class="normal"><a href="#__codelineno-0-32">32</a></span>
+<span class="normal"><a href="#__codelineno-0-33">33</a></span>
+<span class="normal"><a href="#__codelineno-0-34">34</a></span>
+<span class="normal"><a href="#__codelineno-0-35">35</a></span>
+<span class="normal"><a href="#__codelineno-0-36">36</a></span>
+<span class="normal"><a href="#__codelineno-0-37">37</a></span>
+<span class="normal"><a href="#__codelineno-0-38">38</a></span>
+<span class="normal"><a href="#__codelineno-0-39">39</a></span>
+<span class="normal"><a href="#__codelineno-0-40">40</a></span>
+<span class="normal"><a href="#__codelineno-0-41">41</a></span>
+<span class="normal"><a href="#__codelineno-0-42">42</a></span>
+<span class="normal"><a href="#__codelineno-0-43">43</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="cm">/****                                                                 Таблиці ****/</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a>
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="w">    </span><span class="n">ID</span><span class="w">            </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="w">    </span><span class="n">NOM</span><span class="w">           </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="w">    </span><span class="n">PRIX</span><span class="w">          </span><span class="n">DOUBLE</span><span class="w"> </span><span class="k">PRECISION</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="w">    </span><span class="n">STOCKACTUEL</span><span class="w">   </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="w">    </span><span class="n">STOCKMINIMUM</span><span class="w">  </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="p">);</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14"></a>
+<a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">,</span><span class="w"> </span><span class="n">NOM</span><span class="p">,</span><span class="w"> </span><span class="n">PRIX</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKACTUEL</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKMINIMUM</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="s1">&#39;article1&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">,</span><span class="w"> </span><span class="n">NOM</span><span class="p">,</span><span class="w"> </span><span class="n">PRIX</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKACTUEL</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKMINIMUM</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="s1">&#39;article2&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">,</span><span class="w"> </span><span class="n">NOM</span><span class="p">,</span><span class="w"> </span><span class="n">PRIX</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKACTUEL</span><span class="p">,</span><span class="w"> </span><span class="n">STOCKMINIMUM</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="s1">&#39;article3&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">300</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18"></a>
+<a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="k">COMMIT</span><span class="w"> </span><span class="k">WORK</span><span class="p">;</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20"></a>
+<a id="__codelineno-0-21" name="__codelineno-0-21"></a>
+<a id="__codelineno-0-22" name="__codelineno-0-22"></a>
+<a id="__codelineno-0-23" name="__codelineno-0-23"></a><span class="cm">/* Визначення перевірочних обмежень */</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24"></a>
+<a id="__codelineno-0-25" name="__codelineno-0-25"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_ID</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_PRIX</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">PRIX</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-0-27" name="__codelineno-0-27"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKACTUEL</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKACTUEL</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-0-28" name="__codelineno-0-28"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKMINIMUM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKMINIMUM</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-0-29" name="__codelineno-0-29"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_NOM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="o">&lt;&gt;</span><span class="s1">&#39;&#39;</span><span class="p">);</span>
+<a id="__codelineno-0-30" name="__codelineno-0-30"></a>
+<a id="__codelineno-0-31" name="__codelineno-0-31"></a>
+<a id="__codelineno-0-32" name="__codelineno-0-32"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-33" name="__codelineno-0-33"></a><span class="cm">/****                                                     Унікальні обмеження ****/</span>
+<a id="__codelineno-0-34" name="__codelineno-0-34"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-35" name="__codelineno-0-35"></a>
+<a id="__codelineno-0-36" name="__codelineno-0-36"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">UNQ_NOM</span><span class="w"> </span><span class="k">UNIQUE</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="p">);</span>
+<a id="__codelineno-0-37" name="__codelineno-0-37"></a>
+<a id="__codelineno-0-38" name="__codelineno-0-38"></a>
+<a id="__codelineno-0-39" name="__codelineno-0-39"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-40" name="__codelineno-0-40"></a><span class="cm">/****                                                           Первинні ключі ****/</span>
+<a id="__codelineno-0-41" name="__codelineno-0-41"></a><span class="cm">/******************************************************************************/</span>
+<a id="__codelineno-0-42" name="__codelineno-0-42"></a>
+<a id="__codelineno-0-43" name="__codelineno-0-43"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">PK_ARTICLES</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">);</span>
+</code></pre></div></td></tr></table></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007EC0000048FED74F14D.png" width="609" height="350" style="display:inline-block; margin:4px;width:16.101cm;height:9.26cm;" class="odt-zoomable" data-zoom-src="images/10000000000007EC0000048FED74F14D.png" /></td></tr></table>
+
+<ul>
+  <li>в [7]: завантажений скрипт
+  </li>
+  <li>в [8]: його виконують
+  </li>
+  <li>в [9]: таблиця [ARTICLES] створена
+  </li>
+</ul>
+
+<p><span id="refheading10404411168783983" name="refheading10404411168783983" class="odt-bookmark-anchor"></span>
+<span id="mysql5-adonet" name="mysql5-adonet" class="odt-bookmark-anchor"></span></p>
+<h3 id="1425-adonet-mysql5">14.2.5. <span style="color: #4f81bd"><strong>Встановлення коннектора</strong> <strong>ADO.NET з MySQL5</strong></span></h3>
+<p>Коннектор ADO.NET з MySQL5 доступний (квітень 2008 р.) за адресою [http://dev.mysql.com/downloads/connector/net/5.1.html]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002A5000000FDE2B83072.png" width="339" height="127" style="display:inline-block; margin:4px;width:8.961cm;height:3.35cm;" class="odt-zoomable" data-zoom-src="images/10000000000002A5000000FDE2B83072.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000212000000539A6A31C0.png" width="265" height="42" style="display:inline-block; margin:4px;width:7.01cm;height:1.101cm;" class="odt-zoomable" data-zoom-src="images/1000000000000212000000539A6A31C0.png" /></td></tr></table>
+
+<p>Встановлення цього коннектора додає простір імен до платформи .NET:</p>
+<p><span id="refheading10404431168783983" name="refheading10404431168783983" class="odt-bookmark-anchor"></span>
+<span id="mysql5-odbc" name="mysql5-odbc" class="odt-bookmark-anchor"></span>
+<span id="mysql5-adonet1" name="mysql5-adonet1" class="odt-bookmark-anchor"></span></p>
+<h3 id="1426-odbc-mysql5">14.2.6. <span style="color: #4f81bd"><strong>Встановлення драйвера</strong> <strong>ODBC</strong> <strong>від MySQL5</strong></span></h3>
+<p>Коннектор ODBC (Open DataBase Connectivity) від MySQL5 доступний (квітень 2008 р.) за адресою [http://dev.mysql.com/downloads/connector/odbc/3.51.html]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002F30000011444769657.png" width="378" height="138" style="display:inline-block; margin:4px;width:9.991cm;height:3.649cm;" class="odt-zoomable" data-zoom-src="images/10000000000002F30000011444769657.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001B000000077124AD36B.png" width="265" height="73" style="display:inline-block; margin:4px;width:7.01cm;height:1.921cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B000000077124AD36B.png" /></td></tr></table>
+
+<p>Після встановлення наявність з&#x27;єднувача ODBC можна перевірити таким чином:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004CA00000224FA7B01AD.png" width="368" height="164" style="display:inline-block; margin:4px;width:9.73cm;height:4.35cm;" class="odt-zoomable" data-zoom-src="images/10000000000004CA00000224FA7B01AD.png" /></td></tr></table>
+
+<ul>
+  <li>у [1] виберіть [Outils d&#x27;administration] (у XP Pro: Меню «Пуск» / «Панель керування» / «Продуктивність та обслуговування» / «Адміністративні інструменти»)
+  </li>
+  <li>у [2] двічі клацніть на [Sources de données (ODBC)]
+  </li>
+  <li>у [3] виберіть вкладку [Pilotes ODBC]
+  </li>
+  <li>у [4] — драйвер ODBC з MySQL
+  </li>
+</ul>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Цей навчальний курс, написаний <strong>Сержем Тахе</strong>, надається громадськості на умовах
+        <em>ліцензії Creative Commons «Вказання авторства — Без комерційного використання —
+        Поділитися на тих самих умовах 3.0 без змін</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
